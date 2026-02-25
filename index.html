@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>AI 5D</title>
+</head>
+<body>
+  <h1>AI 5D TEST</h1>
+  <button onclick="go()">Test AI</button>
+
+  <script>
+    function go() {
+      fetch("/api/generate", { method: "POST" })
+        .then(res => res.json())
+        .then(data => console.log(data))
+        .catch(err => console.log(err));
+    }
+  </script>
+</body>
+</html>
